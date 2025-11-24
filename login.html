@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Войти - Корочки.есть</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-text">🎓 Корочки.есть</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="courses.html">Курсы</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="application.html">Заявки</a></li>
+                    <li><a href="login.html" class="btn-login active">Войти</a></li>
+                    <li><a href="registrationForm.html" class="btn-register">Регистрация</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="login-hero">
+            <div class="login-background"></div>
+            <div class="container">
+                <div class="login-form-container">
+                    <div class="login-box fade-in">
+                        <div class="login-header">
+                            <h2>Добро пожаловать!</h2>
+                            <p>Войдите в свой аккаунт, чтобы продолжить обучение</p>
+                        </div>
+                        <form id="loginForm">
+                            <div class="form-group">
+                                <label for="email">
+                                    <span class="label-icon">✉️</span>
+                                    E-mail
+                                </label>
+                                <div class="input-wrapper">
+                                    <input type="email" id="email" name="email" placeholder="example@email.com" required autocomplete="email">
+                                    <span class="input-focus-line"></span>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="password">
+                                    <span class="label-icon">🔒</span>
+                                    Пароль
+                                </label>
+                                <div class="input-wrapper">
+                                    <input type="password" id="password" name="password" placeholder="Введите ваш пароль" required autocomplete="current-password">
+                                    <button type="button" class="toggle-password" aria-label="Показать пароль">👁️</button>
+                                    <span class="input-focus-line"></span>
+                                </div>
+                                <div class="password-options">
+                                    <label class="remember-me">
+                                        <input type="checkbox" id="rememberMe">
+                                        <span class="checkmark"></span>
+                                        Запомнить меня
+                                    </label>
+                                    <a href="#" class="forgot-password">Забыли пароль?</a>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">
+                                <span class="btn-text">Войти</span>
+                                <span class="btn-loader"></span>
+                            </button>
+                            
+                            <div class="social-login">
+                                <div class="divider">
+                                    <span>или войдите через</span>
+                                </div>
+                                <div class="social-buttons">
+                                    <button type="button" class="social-btn google-btn">
+                                        <span class="social-icon">🔍</span>
+                                        Google
+                                    </button>
+                                    <button type="button" class="social-btn vk-btn">
+                                        <span class="social-icon">VK</span>
+                                        ВКонтакте
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="form-footer">
+                                <p>Нет аккаунта? <a href="registrationForm.html" class="link">Зарегистрироваться</a></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Корочки.есть</h3>
+                    <p>Ваш путь к успешной сдаче экзаменов</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="courses.html">Курсы</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="reviews.html">Отзывы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Email: info@korochki.est</li>
+                        <li>Телефон: +7 (999) 123-45-67</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Корочки.есть. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script2.js"></script>
+</body>
+</html>
+

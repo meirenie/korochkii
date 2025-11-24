@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Корочки.есть</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-text">🎓 Корочки.есть</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="courses.html">Курсы</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="application.html">Заявки</a></li>
+                    <li><a href="login.html" class="btn-login">Войти</a></li>
+                    <li><a href="registrationForm.html" class="btn-register active">Регистрация</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="registration-hero">
+            <div class="registration-background"></div>
+            <div class="container">
+                <div class="registration-form-container">
+                    <div class="registration-box fade-in">
+                        <div class="registration-header">
+                            <h2>Создайте аккаунт</h2>
+                            <p>Присоединяйтесь к тысячам учеников, которые готовятся к экзаменам с нами</p>
+                        </div>
+                        <form id="registrationForm">
+                            <div class="form-group">
+                                <label for="fio">
+                                    <span class="label-icon">👤</span>
+                                    ФИО
+                                </label>
+                                <div class="input-wrapper">
+                                    <input type="text" id="fio" name="fio" placeholder="Введите ваше полное имя" required>
+                                    <span class="input-focus-line"></span>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">
+                                    <span class="label-icon">✉️</span>
+                                    E-mail
+                                </label>
+                                <div class="input-wrapper">
+                                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                                    <span class="input-focus-line"></span>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="password">
+                                    <span class="label-icon">🔒</span>
+                                    Пароль
+                                </label>
+                                <div class="input-wrapper">
+                                    <input type="password" id="password" name="password" placeholder="Минимум 8 символов" required>
+                                    <button type="button" class="toggle-password" aria-label="Показать пароль">👁️</button>
+                                    <span class="input-focus-line"></span>
+                                </div>
+                                <div class="password-strength">
+                                    <div class="strength-bar">
+                                        <div class="strength-fill"></div>
+                                    </div>
+                                    <span class="strength-text">Введите пароль</span>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="confirmPassword">
+                                    <span class="label-icon">🔐</span>
+                                    Повторите пароль
+                                </label>
+                                <div class="input-wrapper">
+                                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Повторите пароль" required>
+                                    <button type="button" class="toggle-password" aria-label="Показать пароль">👁️</button>
+                                    <span class="input-focus-line"></span>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="agreeTerms" required>
+                                    <span class="checkmark"></span>
+                                    Я согласен с <a href="#" class="link">условиями использования</a> и <a href="#" class="link">политикой конфиденциальности</a>
+                                </label>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">
+                                <span class="btn-text">Зарегистрироваться</span>
+                                <span class="btn-loader"></span>
+                            </button>
+                            
+                            <div class="form-footer">
+                                <p>Уже есть аккаунт? <a href="login.html" class="link">Войти</a></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Корочки.есть</h3>
+                    <p>Ваш путь к успешной сдаче экзаменов</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="courses.html">Курсы</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="reviews.html">Отзывы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Email: info@korochki.est</li>
+                        <li>Телефон: +7 (999) 123-45-67</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Корочки.есть. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script1.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оставить заявку - Корочки.есть</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-text">🎓 Корочки.есть</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="courses.html">Курсы</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="application.html" class="active">Заявки</a></li>
+                    <li><a href="login.html" class="btn-login">Войти</a></li>
+                    <li><a href="registrationForm.html" class="btn-register">Регистрация</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="application-hero">
+            <div class="application-background"></div>
+            <div class="container">
+                <div class="application-form-container">
+                    <div class="application-box fade-in">
+                        <div class="application-header">
+                            <h2>Оставить заявку</h2>
+                            <p>Заполните форму, и мы свяжемся с вами в ближайшее время для обсуждения деталей обучения</p>
+                        </div>
+                        <form id="applicationForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fio">
+                                        <span class="label-icon">👤</span>
+                                        ФИО
+                                    </label>
+                                    <div class="input-wrapper">
+                                        <input type="text" id="fio" name="fio" placeholder="Введите ваше полное имя" required>
+                                        <span class="input-focus-line"></span>
+                                    </div>
+                                    <span class="error-message"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone">
+                                        <span class="label-icon">📱</span>
+                                        Телефон
+                                    </label>
+                                    <div class="input-wrapper">
+                                        <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" required>
+                                        <span class="input-focus-line"></span>
+                                    </div>
+                                    <span class="error-message"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">
+                                        <span class="label-icon">✉️</span>
+                                        E-mail
+                                    </label>
+                                    <div class="input-wrapper">
+                                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                                        <span class="input-focus-line"></span>
+                                    </div>
+                                    <span class="error-message"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="grade">
+                                        <span class="label-icon">📚</span>
+                                        Класс
+                                    </label>
+                                    <div class="input-wrapper">
+                                        <select id="grade" name="grade" required>
+                                            <option value="">Выберите класс</option>
+                                            <option value="9">9 класс (ОГЭ)</option>
+                                            <option value="10">10 класс</option>
+                                            <option value="11">11 класс (ЕГЭ)</option>
+                                            <option value="other">Другое</option>
+                                        </select>
+                                        <span class="input-focus-line"></span>
+                                    </div>
+                                    <span class="error-message"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">
+                                    <span class="label-icon">📖</span>
+                                    Предмет
+                                </label>
+                                <div class="input-wrapper">
+                                    <select id="subject" name="subject" required>
+                                        <option value="">Выберите предмет</option>
+                                        <option value="mathematics">Математика</option>
+                                        <option value="russian">Русский язык</option>
+                                        <option value="english">Английский язык</option>
+                                        <option value="physics">Физика</option>
+                                        <option value="chemistry">Химия</option>
+                                        <option value="biology">Биология</option>
+                                        <option value="history">История</option>
+                                        <option value="social">Обществознание</option>
+                                        <option value="literature">Литература</option>
+                                        <option value="geography">География</option>
+                                        <option value="informatics">Информатика</option>
+                                        <option value="other">Другой предмет</option>
+                                    </select>
+                                    <span class="input-focus-line"></span>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="exam">
+                                    <span class="label-icon">🎯</span>
+                                    Тип экзамена
+                                </label>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="exam" value="oge" required>
+                                        <span class="radio-custom"></span>
+                                        <span class="radio-text">ОГЭ</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="exam" value="ege" required>
+                                        <span class="radio-custom"></span>
+                                        <span class="radio-text">ЕГЭ</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="exam" value="both" required>
+                                        <span class="radio-custom"></span>
+                                        <span class="radio-text">ОГЭ и ЕГЭ</span>
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="exam" value="other" required>
+                                        <span class="radio-custom"></span>
+                                        <span class="radio-text">Другое</span>
+                                    </label>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">
+                                    <span class="label-icon">💬</span>
+                                    Комментарий или пожелания
+                                </label>
+                                <div class="input-wrapper">
+                                    <textarea id="message" name="message" rows="4" placeholder="Расскажите о ваших целях, текущем уровне подготовки или любых других вопросах..."></textarea>
+                                    <span class="input-focus-line"></span>
+                                </div>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="agreeTerms" required>
+                                    <span class="checkmark"></span>
+                                    Я согласен с <a href="#" class="link">условиями обработки персональных данных</a>
+                                </label>
+                                <span class="error-message"></span>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">
+                                <span class="btn-text">Отправить заявку</span>
+                                <span class="btn-loader"></span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Корочки.есть</h3>
+                    <p>Ваш путь к успешной сдаче экзаменов</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="courses.html">Курсы</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="reviews.html">Отзывы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Email: info@korochki.est</li>
+                        <li>Телефон: +7 (999) 123-45-67</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Корочки.есть. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script3.js"></script>
+</body>
+</html>
+
